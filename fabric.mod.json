@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "drwal",
+	"version": "${version}",
+	"name": "Drwal Bot",
+	"description": "Automatycznie scina cale drzewa (tez 2x2), sadzi sadzonki z powrotem i idzie do nastepnego drzewa. Start/Stop: F8.",
+	"authors": [
+		"Ty"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.drwal.DrwalMod"
+		],
+		"client": [
+			"com.drwal.client.DrwalClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
